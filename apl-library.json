@@ -1,0 +1,20 @@
+{
+  "name": "apiverve_textlemmatizer",
+  "package": "apiverve-textlemmatizer",
+  "version": "1.0.0",
+  "title": "مكتبة apiverve_textlemmatizer — مكتبة apiverve_textlemmatizer للغة APL للغة APL",
+  "description": "مكتبة apiverve_textlemmatizer للغة APL. كلمات عربية للغة APL تلف حزمة apiverve_textlemmatizer.",
+  "entry": "apiverve_textlemmatizer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "apiverve-textlemmatizer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "apiverve_textlemmatizer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-apiverve_textlemmatizer"
+}
