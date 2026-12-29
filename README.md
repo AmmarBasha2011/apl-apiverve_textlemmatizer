@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة apiverve_textlemmatizer للغة APL
 
 مكتبة apiverve_textlemmatizer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `apiverve_textlemmatizer`.
